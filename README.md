@@ -6,6 +6,7 @@ I'm a mechatronics engineer who builds robots, embedded systems and machine lear
 
 ### Robotics
 
+- **[White Ridge](https://nerdyagamia.github.io/white-ridge/):** a free browser game that teaches ROS 2 and Gazebo through a mountain climb, ending with a robot arm you program yourself ([code](https://github.com/nerdyagamia/white-ridge)).
 - **[4-DOF robotic arm](https://github.com/nerdyagamia/ros2-robotic-arm):** pick-and-place in ROS 2 and Gazebo, with analytic inverse kinematics.
 - **[Face detection](https://github.com/nerdyagamia/ros2-face-detection):** a ROS 2 and OpenCV pipeline with a custom message type.
 
